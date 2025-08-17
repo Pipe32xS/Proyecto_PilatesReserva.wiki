@@ -5,7 +5,7 @@ ofreciendo a los clientes un sistema ágil para organizar sus clases y a los adm
  - Nombre del proyecto: PilatesReserva  
  - Descripción breve:Plataforma que permite a los clientes reservar clases de Pilates y a los administradores gestionar usuarios, 
  - reservas y reportes.  
-   - Tecnologías principales: 
+ - Tecnologías principales: 
    - Django (Python)  
    - SQLite / PostgreSQL  
    - HTML, CSS, JavaScript  
